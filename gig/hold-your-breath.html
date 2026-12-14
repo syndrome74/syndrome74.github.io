@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1019">
+  <title>Hold Your Breath | Syed Basil Shah</title>
+  <meta name="description" content="You’re an astronaut with three minutes of oxygen to get through four rooms. How much of that time would you spend fighting an enemy?">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/ttf" href="display.ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="media.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="Basil Shah home"><img src="mark.svg" alt="" width="38" height="34">Basil Shah</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#projects" class="in-projects">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <a class="cv" href="Syed-Basil-Shah-CV.pdf" aria-label="View my CV as a PDF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h8"/></svg> View CV</a>
+  </div>
+</header>
+<main id="main">
+<div class="wrap detail" data-project="breath">
+  <div class="intro">
+    <div>
+      <div class="eyebrow"><svg class="star" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9 1h2v5h3v3h5v2h-5v3h-3v5H9v-5H6v-3H1V9h5V6h3z"/></svg> Survival horror</div>
+      <h1>Hold Your Breath</h1>
+      <p class="lead">You’re an astronaut with three minutes of oxygen to get through four rooms. How much of that time would you spend fighting an enemy?</p>
+      <dl class="facts"><div><dt>Format</dt><dd>Unity 6 · C#</dd></div><div><dt>My role</dt><dd>Design and programming</dd></div></dl>
+    </div>
+    <figure id="cover"><img class="art" src="breath.png" alt="An astronaut faces an airlock in a dark turquoise corridor." width="320" height="184"><figcaption>Project cover illustration</figcaption></figure>
+  </div>
+  <div id="media"></div>
+  <div class="story">
+    <div><section><h2>Making every second count</h2><p>I designed and developed this 2D survival horror game in Unity 6. I wanted the player to feel the cost of every pause, so I gave them one oxygen supply for the entire journey. Time spent in the first room matters in the last one.</p></section>
+<section><h2>Giving encounters a consequence</h2><p>I programmed two endings in C# based on how the player handles enemies. A player can confront a threat or try to slip past it. The decision changes both the immediate risk and the ending they might see.</p></section></div>
+    <aside><div class="eyebrow">The design question</div><p>If two players reach the same room with different amounts of oxygen, will they make different choices about the same enemy?</p><details><summary>What I’d test next</summary><p>I’d test this by noting how much oxygen each player has when they enter a room, whether they choose to fight or evade, and how much oxygen they have left when they leave.</p></details></aside>
+  </div>
+  <nav class="more" aria-label="Project navigation">
+    <a href="index.html#projects">All projects</a>
+    <a href="space-invader-revamped.html"><span>Next project</span>Space Invader Revamped</a>
+  </nav>
+</div>
+</main>
+<footer><div class="wrap end">
+ <span><img src="mark.svg" width="28" height="25" alt=""> Syed Basil Shah</span>
+ <div><a href="https://github.com/syndrome74">GitHub</a><a href="mailto:basilshah125@gmail.com">basilshah125@gmail.com</a></div>
+</div></footer>
+</body>
+</html>

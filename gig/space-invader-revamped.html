@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1019">
+  <title>Space Invader Revamped | Syed Basil Shah</title>
+  <meta name="description" content="For most of the game, you dodge left and right behind bunkers. When the boss arrives, the cover disappears and you can move in every direction.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/ttf" href="display.ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="media.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="Basil Shah home"><img src="mark.svg" alt="" width="38" height="34">Basil Shah</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#projects" class="in-projects">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <a class="cv" href="Syed-Basil-Shah-CV.pdf" aria-label="View my CV as a PDF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h8"/></svg> View CV</a>
+  </div>
+</header>
+<main id="main">
+<div class="wrap detail" data-project="space">
+  <div class="intro">
+    <div>
+      <div class="eyebrow"><svg class="star" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9 1h2v5h3v3h5v2h-5v3h-3v5H9v-5H6v-3H1V9h5V6h3z"/></svg> Arcade shooter</div>
+      <h1>Space Invader Revamped</h1>
+      <p class="lead">For most of the game, you dodge left and right behind bunkers. When the boss arrives, the cover disappears and you can move in every direction.</p>
+      <dl class="facts"><div><dt>Format</dt><dd>Unity 6 · C#</dd></div><div><dt>My role</dt><dd>Gameplay programming</dd></div></dl>
+    </div>
+    <figure id="cover"><img class="art" src="space.png" alt="An angular spacecraft passes a pink ringed planet in a starfield." width="320" height="184"><figcaption>Project cover illustration</figcaption></figure>
+  </div>
+  <div id="media"></div>
+  <div class="story">
+    <div><section><h2>Making cover a choice</h2><p>I built the player movement, health, scoring and power-ups in Unity 6 and C#. The player starts with three hearts and can wrap around the edges of the screen. Each bunker can take three hits. Damage costs 20 points per hit, with a further 50 lost when a bunker breaks.</p></section>
+<section><h2>Changing the rules for the boss</h2><p>I programmed the transition to the boss fight when the last invader falls. I removed the bunkers and unlocked vertical movement so the player could dodge in two dimensions. The boss tracks the player and aims its shots at them. It has five hearts, tracked separately from the player’s health.</p></section></div>
+    <aside><div class="eyebrow">Power-up timing</div><p>A speed boost or multi-shot pickup lasts ten seconds. A heart pickup restores missing health.</p><details><summary>What I’d test next</summary><p>I’d check the instant a timed effect expires, the result of collecting a heart at full health and what happens if the boss fight starts during a speed boost.</p></details></aside>
+  </div>
+  <nav class="more" aria-label="Project navigation">
+    <a href="index.html#projects">All projects</a>
+    <a href="imperium-in-ruin.html"><span>Next project</span>Imperium in Ruin</a>
+  </nav>
+</div>
+</main>
+<footer><div class="wrap end">
+ <span><img src="mark.svg" width="28" height="25" alt=""> Syed Basil Shah</span>
+ <div><a href="https://github.com/syndrome74">GitHub</a><a href="mailto:basilshah125@gmail.com">basilshah125@gmail.com</a></div>
+</div></footer>
+</body>
+</html>
