@@ -50,6 +50,7 @@ p{color:var(--dim);text-wrap:pretty}
 .hero h1{margin:17px 0 19px;font-size:clamp(3.05rem,5.65vw,5.15rem)}
 .hero-text p,.lead{font-size:clamp(18px,1.43vw,21px);line-height:1.63;color:#d2d7e1}
 .hero-text p{max-width:min(93%,485px);text-shadow:0 1px 6px var(--bg)}
+.hero-text p+p{margin-top:.8em}
 .actions{gap:14px;margin-top:31px;flex-wrap:wrap}
 .btn{background:var(--bg)}
 .gold{background:var(--gold);color:#19151a;border-color:var(--gold)}
