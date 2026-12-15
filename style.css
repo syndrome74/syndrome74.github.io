@@ -39,7 +39,7 @@ p{color:var(--dim);text-wrap:pretty}
 .hero{position:relative;isolation:isolate}
 .panorama{
   position:absolute;inset:0;z-index:-1;max-width:1640px;height:min(37vw,606px);margin:auto;
-  background:url(pixel-orbit.png) right center/94% auto no-repeat;
+  background:url(planets.png) right center/94% auto no-repeat;
   image-rendering:pixelated;
   mask-image:linear-gradient(to right,transparent 46%,black 51%);
 }

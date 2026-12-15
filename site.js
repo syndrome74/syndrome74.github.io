@@ -24,12 +24,7 @@
     for (const el of document.querySelectorAll('.brand,.cv,.top nav,.actions,.end span,.end div,.more a,aside,figure,.art,#media')) {
       keepClear.push(el.getBoundingClientRect());
     }
-    // The illustration has its own stars. Keep the two layers clear of each other.
-    const scene = document.querySelector('.panorama')?.getBoundingClientRect();
-    if (scene) keepClear.push({
-      left: scene.left + (small ? 0 : scene.width * .48),
-      right: scene.right, top: scene.top, bottom: scene.bottom
-    });
+    // The transparent planets sit over this same sky, at the same spacing.
     // Repeat the same sky on each page. No animation or scroll listener.
     let seed = 7411;
     const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
@@ -49,12 +44,13 @@
           cx > r.left - pad && cx < r.right + pad && cy > r.top - pad && cy < r.bottom + pad)) continue;
 
         ctx.fillStyle = bright ? '#ffce8b' : colour;
-        ctx.globalAlpha = bright ? .66 + .32 * opacity : .46 + .46 * opacity;
+        ctx.globalAlpha = bright ? .78 + .22 * opacity : .46 + .46 * opacity;
         if (bright) {
           const size = shape > .95 ? 2 : 1;
           ctx.fillRect(x - size * 2, y, size * 5, size);
           ctx.fillRect(x, y - size * 2, size, size * 5);
           if (shape > .98) ctx.fillRect(x - size, y - size, size * 3, size * 3);
+          ctx.globalAlpha = 1;
           ctx.fillStyle = '#fff4d2';
           ctx.fillRect(x, y, size, size);
         } else {
