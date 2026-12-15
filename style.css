@@ -35,7 +35,12 @@ p{color:var(--dim);text-wrap:pretty}
 .cv svg{color:var(--gold)}
 .cv:hover,.btn:hover{border-color:var(--gold);color:var(--gold)}
 .hero{position:relative;isolation:isolate}
-.panorama{position:absolute;inset:0;z-index:-1;background:url(lookout.png) center 49%/cover no-repeat;image-rendering:pixelated}
+.panorama{
+  position:absolute;inset:0;z-index:-1;max-width:1640px;height:min(37vw,606px);margin:auto;
+  background:linear-gradient(to right,var(--bg),#0c101966 35%,#0c1019aa 45%,transparent 56%),
+             url(orbit.webp) right center/94% auto no-repeat;
+  mask-image:linear-gradient(transparent,black 9%,black 84%,transparent);
+}
 .hero .wrap{min-height:clamp(444px,39.5vw,628px);display:flex;align-items:center}
 .hero-text{padding:60px 0 66px;width:53%}
 .eyebrow,.meta,dt,.more span{font:400 14px/1.5 var(--code);letter-spacing:.09em;color:var(--gold);text-transform:uppercase;gap:11px}
@@ -100,14 +105,13 @@ summary{cursor:pointer;color:var(--gold);font:700 17px/1.4 var(--head)}
 #media iframe{width:100%;max-width:900px;aspect-ratio:16/9;display:block;border:none;border-radius:10px;margin-top:15px}
 #media a{display:inline-flex;margin-top:14px}
 #cover .shot{width:100%;height:auto;image-rendering:auto;border-radius:10px}
-@media(min-width:1600px){
-.panorama{background-size:1600px auto;background-position:calc(50% + 20px) center;mask-image:linear-gradient(to right,transparent calc(50% - 780px),black 50%,black calc(50% + 700px),transparent calc(50% + 820px))}
+@media(min-width:1640px){
+.panorama:after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 94%,var(--bg))}
 }
 @media(max-width:1050px){
 .wrap{width:89%}
 .hero-text{width:54%}
 .hero-text p{max-width:92%;font-size:18px}
-.panorama{background-position:58% center}
 .story{gap:44px;grid-template-columns:1.32fr 1fr}
 .intro{gap:4.5%;grid-template-columns:1fr 1fr}
 }
@@ -117,8 +121,10 @@ summary{cursor:pointer;color:var(--gold);font:700 17px/1.4 var(--head)}
 .hero-text{padding:43px 0 58px;width:62%}
 .hero-text p{max-width:84%}
 .hero h1{font-size:clamp(44px,6.35vw,55px)}
-.panorama{background-position:68% center}
-.panorama:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--bg),#0c1019b8 47%,transparent 69%)}
+.panorama{
+  background-image:linear-gradient(to right,var(--bg),#0c1019da 48%,transparent 58%),url(orbit.webp);
+  background-position:center,calc(100% + 1.5vw) center
+}
 .intro,.story,.contact .story{grid-template-columns:100%;gap:36px}
 .intro figure{padding:0}
 .intro h1{font-size:clamp(2.75rem,7vw,4rem)}
@@ -136,8 +142,11 @@ summary{cursor:pointer;color:var(--gold);font:700 17px/1.4 var(--head)}
 .top nav{grid-row:2;grid-column:1/-1;gap:12px;justify-content:space-between}
 .top nav a{padding:6px 0 13px}
 .hero{display:flex;flex-direction:column}
-.panorama{order:2;position:relative;width:100%;height:clamp(212px,51vw,340px);background-size:auto 109%;background-position:right 66%;margin-top:0;mask-image:linear-gradient(transparent 0%,black 24%,black 93%,transparent)}
-.panorama:after{display:none}
+.panorama{
+  order:2;position:relative;width:100%;height:63vw;margin-top:12px;
+  background-image:url(orbit.webp);background-size:auto 100%;background-position:right center;
+  mask-image:linear-gradient(transparent,black 16%,black 82%,transparent)
+}
 .hero .wrap{min-height:0}
 .hero-text{width:100%;padding:43px 0 0}
 .hero-text p{max-width:36em;font-size:17px;line-height:1.6}
