@@ -1,10 +1,12 @@
 @font-face{font-family:Display;src:url(display.ttf) format('truetype');font-weight:700;font-display:swap}
 @font-face{font-family:Text;src:url(text.ttf) format('truetype');font-weight:400;font-display:swap}
 @font-face{font-family:Mono;src:url(mono.ttf) format('truetype');font-display:swap}
-:root{color-scheme:dark;--bg:#0c1019;--fg:#fcf9f3;--dim:#bec5d3;--sub:#a8afc2;--line:#2a3040;--gold:#ffc272;--head:Display,Arial,sans-serif;--code:Mono,monospace}
+:root{color-scheme:dark;--bg:#000;--fg:#fcf9f3;--dim:#bec5d3;--sub:#a8afc2;--line:#2a3040;--gold:#ffc272;--head:Display,Arial,sans-serif;--code:Mono,monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 Text,Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+body{position:relative;isolation:isolate;margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 Text,Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+.starfield{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;image-rendering:pixelated}
+@media print{.starfield{display:none}}
 main{flex:1}
 ::selection{background:#ffd299;color:var(--bg)}
 img,svg{display:block;max-width:100%}
@@ -37,9 +39,9 @@ p{color:var(--dim);text-wrap:pretty}
 .hero{position:relative;isolation:isolate}
 .panorama{
   position:absolute;inset:0;z-index:-1;max-width:1640px;height:min(37vw,606px);margin:auto;
-  background:linear-gradient(to right,var(--bg),#0c101966 35%,#0c1019aa 45%,transparent 56%),
-             url(orbit.webp) right center/94% auto no-repeat;
-  mask-image:linear-gradient(transparent,black 9%,black 84%,transparent);
+  background:url(pixel-orbit.png) right center/94% auto no-repeat;
+  image-rendering:pixelated;
+  mask-image:linear-gradient(to right,transparent 46%,black 51%);
 }
 .hero .wrap{min-height:clamp(444px,39.5vw,628px);display:flex;align-items:center}
 .hero-text{padding:60px 0 66px;width:53%}
@@ -47,9 +49,9 @@ p{color:var(--dim);text-wrap:pretty}
 .star{flex:none}
 .hero h1{margin:17px 0 19px;font-size:clamp(3.05rem,5.65vw,5.15rem)}
 .hero-text p,.lead{font-size:clamp(18px,1.43vw,21px);line-height:1.63;color:#d2d7e1}
-.hero-text p{max-width:min(93%,485px);text-shadow:0 1px 6px #0c1019}
+.hero-text p{max-width:min(93%,485px);text-shadow:0 1px 6px var(--bg)}
 .actions{gap:14px;margin-top:31px;flex-wrap:wrap}
-.btn{background:#0c1019a6}
+.btn{background:var(--bg)}
 .gold{background:var(--gold);color:#19151a;border-color:var(--gold)}
 .gold:hover{background:#ffd6a1;color:#161424}
 .collection{padding:34px 0 79px}
@@ -105,9 +107,6 @@ summary{cursor:pointer;color:var(--gold);font:700 17px/1.4 var(--head)}
 #media iframe{width:100%;max-width:900px;aspect-ratio:16/9;display:block;border:none;border-radius:10px;margin-top:15px}
 #media a{display:inline-flex;margin-top:14px}
 #cover .shot{width:100%;height:auto;image-rendering:auto;border-radius:10px}
-@media(min-width:1640px){
-.panorama:after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 94%,var(--bg))}
-}
 @media(max-width:1050px){
 .wrap{width:89%}
 .hero-text{width:54%}
@@ -122,8 +121,8 @@ summary{cursor:pointer;color:var(--gold);font:700 17px/1.4 var(--head)}
 .hero-text p{max-width:84%}
 .hero h1{font-size:clamp(44px,6.35vw,55px)}
 .panorama{
-  background-image:linear-gradient(to right,var(--bg),#0c1019da 48%,transparent 58%),url(orbit.webp);
-  background-position:center,calc(100% + 1.5vw) center
+  mask-image:linear-gradient(to right,transparent 47%,black 57%);
+  background-position:calc(100% + 1.5vw) center
 }
 .intro,.story,.contact .story{grid-template-columns:100%;gap:36px}
 .intro figure{padding:0}
@@ -144,8 +143,7 @@ summary{cursor:pointer;color:var(--gold);font:700 17px/1.4 var(--head)}
 .hero{display:flex;flex-direction:column}
 .panorama{
   order:2;position:relative;width:100%;height:63vw;margin-top:12px;
-  background-image:url(orbit.webp);background-size:auto 100%;background-position:right center;
-  mask-image:linear-gradient(transparent,black 16%,black 82%,transparent)
+  background-size:auto 100%;background-position:right center;mask-image:none
 }
 .hero .wrap{min-height:0}
 .hero-text{width:100%;padding:43px 0 0}
