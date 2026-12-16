@@ -25,8 +25,7 @@ h3{font-size:clamp(1.37rem,1.9vw,1.65rem);letter-spacing:-.035em;line-height:1.2
 p{color:var(--dim);text-wrap:pretty}
 .wrap{width:min(86%,1200px);margin:auto}
 .top,.brand,.top nav,.cv,.btn,.actions,.eyebrow,.end,.end span,.end div,.more{display:flex;align-items:center}
-.bar,footer{position:relative}
-.bar::before,footer::before{content:"";position:absolute;inset:0;z-index:-2;background:#0c1019;pointer-events:none}
+.bar,footer{position:relative;background:#0c1019}
 .bar{border-bottom:1px solid #242938}
 .top{min-height:76px;gap:clamp(20px,3.8vw,58px)}
 .brand{font:700 23px/1 var(--head);letter-spacing:-.05em;gap:11px;margin-right:auto}
