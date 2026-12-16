@@ -27,15 +27,15 @@
     <div>
       <div class="eyebrow"><svg class="star" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9 1h2v5h3v3h5v2h-5v3h-3v5H9v-5H6v-3H1V9h5V6h3z"/></svg> Arcade shooter</div>
       <h1>Space Invader Revamped</h1>
-      <p class="lead">For most of the game, you're fighting an army, but once that army has been defeated, you face something much greater, more stronger and something that has the power of an army in one single ship.</p>
+      <p class="lead">For most of the game, you dodge left and right behind bunkers. When the boss arrives, the cover disappears and you can move in every direction.</p>
       <dl class="facts"><div><dt>Format</dt><dd>Unity 6 · C#</dd></div><div><dt>My role</dt><dd>Gameplay programming</dd></div></dl>
     </div>
-    <figure id="cover"><img class="art" src="space.png" alt="An angular spacecraft passes a pink ringed planet in a starfield." width="320" height="184"><figcaption>Project cover illustration</figcaption></figure>
+    <figure id="cover"><img class="art" src="space.png?v=6a32eab" style="height:auto" alt="A blue ship fires past four bunkers at a red invader." width="320" height="184"><figcaption>Space Invader Revamped gameplay</figcaption></figure>
   </div>
   <div id="media"></div>
   <div class="story">
-    <div><section><h2>Making cover a choice</h2><p>The enemies in the first stage of the game move completely differently to the one in the second. That is because once all enemies are defeated, a boss appears. This boss has more strength, much more health and a more complex movement system compared to its predecessors. Thing is, if you do get shot in the first stage, you don't get your health replenished once you enter the second, meaning you must gather any health pick-ups you find, or even better, don't get shot. Bunkers also get removed, making it just you and the boss.</p></section>
-<section><h2>Changing the rules for the boss</h2><p>I programmed the transition to the boss fight once the last invader has been killed. The bunkers are removed and the boss spawns after a few seconds giving the player some time to breathe. The boss will have a different movement type to the lesser enemies, making it harder for the player to kill it, the boss will have a fixed aim towards the player, rather than shooting directly down, it will shoot at wherever the player is positioned at.</p></section></div>
+    <div><section><h2>Making cover a choice</h2><p>I built the player movement, health, scoring and power-ups in Unity 6 and C#. The player starts with three hearts and can wrap around the edges of the screen. Each bunker can take three hits. Damage costs 20 points per hit, with a further 50 lost when a bunker breaks.</p></section>
+<section><h2>Changing the rules for the boss</h2><p>I programmed the transition to the boss fight when the last invader falls. I removed the bunkers and unlocked vertical movement so the player could dodge in two dimensions. The boss tracks the player and aims its shots at them. It has five hearts, tracked separately from the player’s health.</p></section></div>
     <aside><div class="eyebrow">Power-up timing</div><p>A speed boost or multi-shot pickup lasts ten seconds. A heart pickup restores missing health.</p><details><summary>What I’d test next</summary><p>I’d check the instant a timed effect expires, the result of collecting a heart at full health and what happens if the boss fight starts during a speed boost.</p></details></aside>
   </div>
   <nav class="more" aria-label="Project navigation">
